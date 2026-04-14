@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/api/dashboard", "destination": "/api/dashboard.py" }
+  ]
+}
